@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Calculus 11 worked solutions</title>
+<meta name="claude:search" content="A worked-solutions answer key for Pre-Calculus 11 notes. Students pick a unit and lesson, click a practice question in a grid, see the answer, then press Show work for numbered steps. Knitted yarn banner, red-orange, charcoal and denim blue on white.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#171412);--ink:light-dark(#1f1d1c,#f2eeeb);--mute:light-dark(#5a5552,#bcb3ad);--main:light-dark(#cf3a0c,#ff9a70);--band:light-dark(#cf3a0c,#7d2508);--soft:light-dark(#f8f3f0,#2b2521);--line:light-dark(#e3d8d2,#483d37);--acc:light-dark(#1c5a8e,#7fbdf0);--card:light-dark(#ffffff,#201b18);--org:light-dark(#1c5a8e,#7fbdf0);--gold:#5b9bd0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.katex{font-size:1.08em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:14px 16px 0}
+.banner{position:relative;max-width:1240px;margin:auto;container-type:inline-size}
+.banner img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 2px 10px #0002}
+.ttl{margin-bottom:12px}
+.ttl h1{margin:0;font-size:clamp(22px,3.2vw,34px);line-height:1.1;font-weight:800;color:#fff}
+.kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#cfe6fa;margin-bottom:2px}
+.ttl p{margin:4px 0 0;opacity:.92}
+.band{background:var(--band);color:#fff;margin:14px -16px 0;padding:14px 16px}
+.band .in{max-width:1240px;margin:auto}
+.picks{display:grid;grid-template-columns:repeat(2,minmax(0,420px));gap:10px}
+@media(max-width:640px){.picks{grid-template-columns:minmax(0,1fr)}}
+.pick{display:grid;gap:4px;font-size:13px;font-weight:600}
+.pick select:disabled{opacity:.6}
+.pick select{min-height:44px;font-size:16px;border-radius:10px;border:0;padding:0 10px;background:#fff;color:#152222}
+.hrow{max-width:1240px;margin:auto}
+.menu{display:flex;gap:10px;margin-bottom:10px}
+.menu a,.menu span{flex:1 1 0;display:flex;flex-direction:column;justify-content:center;min-height:38px;padding:4px 10px;border-radius:9px;font-size:14px;font-weight:700;text-align:center;text-decoration:none;border:1px solid var(--main);background:var(--card);color:var(--main);line-height:1.2}
+.menu a[aria-current]{background:var(--main);color:var(--bg)}
+.menu a:hover{filter:brightness(1.08)}
+.menu span{opacity:.5;cursor:default;border-style:dashed}
+.menu small{display:block;font-size:10px;font-weight:600}
+@media(max-width:640px){.menu{gap:6px}.menu a,.menu span{font-size:12px;padding:4px 2px}}
+</style>
+<header>
+<div class="hrow">
+<nav class="menu" aria-label="Courses">
+<a href="https://mrhuangmath.github.io/math10/">Math10</a>
+<a href="index.html" aria-current="page">Precalc11</a>
+<a href="https://mrhuangmath.github.io/precalc12/">Precalc12</a>
+<a href="https://mrhuangmath.github.io/ibmath11/">IBMath11</a>
+<a href="https://mrhuangmath.github.io/mathvisuals/">Math Visuals</a>
+</nav>
+<div class="banner"><img src="banner.jpg" alt="Mr. Huang Math — Pre-Calculus 11" width="3000" height="800">
+</div>
+</div>
+<div class="band"><div class="in">
+<div class="ttl"><div class="kick">Worked solutions</div><h1 id="title">Choose a unit</h1>
+<p>Choose your unit and a lesson, then click a question to see its answer. Press <b>Show work</b> for the full solution.</p></div>
+<div class="picks"><label class="pick">Unit<select id="su"><option value="">Choose a unit…</option></select></label>
+<label class="pick">Lesson<select id="sl" disabled><option value="">Choose a unit first</option></select></label></div>
+</div></div>
+</header>
+
+<style>
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:auto;padding:20px 16px 40px}
+.empty{color:var(--mute);font-size:17px;padding:24px 4px}
+/* question grid */
+.grid{display:grid;gap:14px}
+.les{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:14px 16px}
+.les h2{margin:0 0 10px;font-size:19px;line-height:1.25}
+.les h2 span{color:var(--main)}
+.cols{display:grid;gap:14px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)!important}}
+.col h3{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--mute);border-bottom:2px solid var(--soft);padding-bottom:4px}
+.col h3 b{color:var(--acc)}
+.qrow{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.chip{min-width:46px;min-height:40px;padding:0 8px;border-radius:9px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font-weight:700;font-size:15px;cursor:pointer}
+.ex{margin-bottom:12px}.ex:last-child{margin-bottom:0}
+.ex h4{margin:0 0 5px;font-size:14px;font-weight:600;color:var(--mute)}.ex h4 b{color:var(--ink);font-weight:800;margin-right:6px}
+.ex .qrow{margin:0}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip[aria-current=true]{background:var(--main);border-color:var(--main);color:var(--bg)}
+/* question view */
+.view{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:20px;scroll-margin-top:12px}
+@media(max-width:860px){.view{grid-template-columns:minmax(0,1fr)}}
+.work{border:1px solid var(--line);border-radius:16px;background:var(--card);background-image:linear-gradient(var(--soft) 1px,transparent 1px),linear-gradient(90deg,var(--soft) 1px,transparent 1px);background-size:24px 24px;padding:18px}
+.wh{margin:0 0 10px;font-size:20px;line-height:1.2}
+.top{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center;margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.top .nav{display:flex;gap:6px}
+.top button{min-height:32px;padding:0 10px;font-size:13px;border-radius:8px;border:1px solid var(--main);background:var(--card);color:var(--main);font-weight:700}
+.top button:disabled{opacity:.4;cursor:default}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--main);border:1px solid var(--line)}
+.tag.ib{background:var(--main);color:var(--bg);border-color:var(--main)}
+.stem{margin:0 0 10px;color:var(--mute)}
+.q{display:flex;gap:6px;align-items:baseline;margin:0 0 10px;color:var(--mute)}
+.q b{color:inherit}.q b.n{flex:none;display:inline-grid;place-items:center;width:25px;height:25px;border:1.5px solid currentColor;border-radius:50%;font-size:13px;line-height:1}
+.ans.hint{background:color-mix(in srgb,var(--gold) 12%,var(--card));border-color:var(--gold)}.ans.hint .lab{color:var(--org)}.ans.hint .m{font-size:16px;overflow-x:visible}
+.q{flex-wrap:wrap}.q>span{flex:1 1 0}
+img.fig{display:block;max-width:min(100%,380px);max-height:260px;width:auto;height:auto;margin:10px 0 2px;background:#fff;border-radius:8px;padding:4px}
+.q .figw{flex:0 0 100%}
+.ans{margin-top:14px;background:var(--card);border:2px solid var(--acc);border-radius:12px;padding:10px 14px}
+.ans .lab{font-size:13px;font-weight:800;color:var(--acc);letter-spacing:.04em;text-transform:uppercase}
+.ans .m{font-size:19px;line-height:1.6;overflow-x:auto;overflow-y:hidden;padding:4px 0}
+.showw{margin-top:14px;min-height:46px;padding:0 20px;border-radius:10px;border:0;background:var(--main);color:var(--bg);font-weight:800;font-size:16px}
+ol.steps{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+ol.steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.sd{font-size:16px}
+.sd b{color:var(--main)}
+.sg{margin-top:10px;max-width:420px}.sg.g{max-width:340px}.sg.nl{max-width:420px}.sg.dia{margin:10px 0 2px}.sg.ang{max-width:230px}.sg.tg{max-width:360px}.sg.t{max-width:230px}.sg svg{display:block;width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:8px}.sg text{font:12px Figtree,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:3.5px;stroke-linejoin:round}.sg .tk{fill:var(--mute);font-size:10px}
+.sm{margin-top:8px;padding:8px 12px;background:var(--soft);border-radius:8px;font-size:18px;line-height:1.6;overflow-x:auto;overflow-y:hidden}
+/* room above and below tall fractions, so wrapped lines do not touch */
+:is(.sm,.m,.mq,.ma,.q,.stem,.ref p) .base{margin-block:4px}
+/* side panels */
+aside{display:grid;gap:16px;position:sticky;top:12px}
+@media(max-width:860px){aside{position:static}}
+.panel{border-radius:16px;padding:16px 18px;border:1px solid var(--line);background:var(--card)}
+.panel h2{margin:0 0 8px;font-size:20px;line-height:1.2}
+.helps{display:flex;flex-wrap:wrap;gap:8px}
+.helps button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--main);background:var(--card);color:var(--main);font-weight:600}
+.helps button[aria-expanded=true]{background:var(--main);color:var(--bg)}
+.ref{margin-top:12px;border-left:4px solid var(--main);padding:4px 0 4px 12px;display:none}
+.ref.open{display:block}
+.ref h3{margin:0 0 6px;font-size:17px}
+.ref p{margin:0 0 6px;line-height:1.6}
+.more .mq{font-size:17px;line-height:1.6;margin:4px 0 10px}
+.more button{min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--acc);background:var(--card);color:var(--acc);font-weight:700}
+.more .ma{overflow-x:auto;overflow-y:hidden;margin:10px 0 0;padding-bottom:4px;line-height:1.6;display:none}
+.more .ma.open{display:block}
+</style>
+<div class="wrap">
+<p class="empty" id="empty">Choose your unit above, then a lesson, to see its practice questions.</p>
+<div class="grid" id="grid" hidden></div>
+
+<div class="view" id="view" hidden>
+<section class="work" aria-live="polite">
+<h2 class="wh">Question and Answer</h2>
+<div class="meta" id="meta"></div>
+<p class="stem" id="stem"></p>
+<div class="q" id="q"></div>
+<div class="ans" id="box"><div class="lab" id="lab">Answer</div><div class="m" id="ans"></div></div>
+<button class="showw" id="bwork" aria-expanded="false" aria-controls="steps">Show work</button>
+<ol class="steps" id="steps" hidden></ol>
+<div class="top"><button id="up">↑ All questions</button><div class="nav"><button id="prev" aria-label="Previous question">← Prev</button><button id="next" aria-label="Next question">Next →</button></div></div>
+</section>
+<aside>
+<div class="panel"><h2>Need a refresher?</h2><div class="helps" id="helps"></div><div class="ref" id="ref"></div></div>
+<div class="panel more"><h2>More practice</h2><div id="more"></div></div>
+</aside>
+</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="data6.js"></script>
+<script src="data2.js"></script>
+<script src="data3.js"></script>
+<script src="data7.js"></script>
+<script src="data9.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// text with $...$ maths; \$ is a literal dollar sign
+function tex(s, big){
+  let out = '', buf = '', m = false;
+  const flush = () => {
+    if (m) { try { out += katex.renderToString((big ? '\\displaystyle ' : '') + buf, {throwOnError:false, strict:false}); } catch(e){ out += esc(buf); } }
+    else out += esc(buf.replace(/\\\$/g, '$'));
+    buf = '';
+  };
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (c === '\\' && s[i+1] === '$') { buf += '\\$'; i++; continue; }
+    if (c === '$') { flush(); m = !m; continue; }
+    buf += c;
+  }
+  flush();
+  return out;
+}
+const line = s => s.split('<br>').map(x => tex(x, true)).join('<br>');
+const html = s => s.split('<br>').map(x => tex(x)).join('<br>');
+// drawings. tri: a triangle in a quadrant. nl: number line. ang: angle in standard position. tg: labelled figure. c: graph with shading
+function tri(g){
+  const S = 220, c = S / 2, [x, y] = g.tri, k = 78 / Math.max(Math.abs(x), Math.abs(y) * 1.05), px = c + x * k, py = c - y * k, sx = Math.sign(x), sy = Math.sign(y);
+  let t = Math.atan2(y, x); if (t < 0) t += 2 * Math.PI;
+  const R = 17, big = t > Math.PI ? 1 : 0, len = Math.hypot(px - c, py - c), nx = -(py - c) / len, ny = (px - c) / len, up = ny * sy < 0 ? 1 : -1;
+  const T = (a, b, s, an, f) => `<text x="${a}" y="${b}" text-anchor="${an}"${f ? ` style="fill:${f}"` : ''}>${esc(s)}</text>`;
+  const rx = (c + px) / 2 + nx * up * 13, ry = (c + py) / 2 + ny * up * 13 + 4;
+  return `<svg viewBox="0 0 ${S} ${S}" role="img" aria-label="Triangle for angle ${esc(g.ang)}: x is ${esc(g.lab[0])}, y is ${esc(g.lab[1])}, r is ${esc(g.lab[2])}">` +
+    `<path d="M6 ${c}H${S - 6}M${c} 6V${S - 6}" stroke="var(--mute)" stroke-width="1.5"/>` + T(S - 6, c - 6, 'x', 'end') + T(c + 7, 16, 'y', 'start') +
+    `<path d="M${c} ${c}L${px} ${py}V${c}Z" fill="var(--soft)" stroke="var(--main)" stroke-width="2.5" stroke-linejoin="round"/>` +
+    `<path d="M${px - sx * 9} ${c}v${-sy * 9}h${sx * 9}" fill="none" stroke="var(--main)" stroke-width="1.5"/>` +
+    `<path d="M${c + R} ${c}A${R} ${R} 0 ${big} 0 ${c + R * Math.cos(t)} ${c - R * Math.sin(t)}" fill="none" stroke="var(--org)" stroke-width="2"/>` + (x > 0 && y < 0 ? T(c - 19, c - 9, g.ang, 'end', 'var(--org)') : T(c + 21, c + (x > 0 ? 15 : -8), g.ang, 'start', 'var(--org)')) +
+    T((c + px) / 2, c + (sy > 0 ? 16 : -7), g.lab[0], 'middle') + T(px + sx * 6, (c + py) / 2 + 4, g.lab[1], sx > 0 ? 'start' : 'end') + T(rx, ry, g.lab[2], up * nx > 0.25 ? 'start' : up * nx < -0.25 ? 'end' : 'middle') + '</svg>';
+}
+const MN = s => String(s).replace(/-/g, '−');
+function numline(g){
+  const W = 420, H = 62, fin = g.nl.flatMap(([a, b]) => [a, b]).filter(v => v !== null);
+  let lo = Math.floor(Math.min(...fin)) - 3, hi = Math.ceil(Math.max(...fin)) + 3; while (hi - lo < 10) { lo--; if (hi - lo < 10) hi++; }
+  const X = v => 22 + (v - lo) * (W - 44) / (hi - lo), y = 24;
+  let o = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Number line"><path d="M6 ${y}H${W - 6}M12 ${y - 5}L5 ${y}L12 ${y + 5}M${W - 12} ${y - 5}L${W - 5} ${y}L${W - 12} ${y + 5}" stroke="var(--mute)" stroke-width="1.5" fill="none"/>`;
+  for (let v = lo; v <= hi; v++) o += `<line x1="${X(v)}" y1="${y - 5}" x2="${X(v)}" y2="${y + 5}" stroke="var(--mute)"/><text class="tk" x="${X(v)}" y="${y + 23}" text-anchor="middle" style="font-size:12px">${MN(v)}</text>`;
+  g.nl.forEach(([a, b]) => { const p = a === null ? 8 : X(a), q = b === null ? W - 8 : X(b); if (a !== b) o += `<line x1="${p}" y1="${y}" x2="${q}" y2="${y}" stroke="var(--main)" stroke-width="5"/>`;
+    if (a === null) o += `<path d="M2 ${y}l12 -8v16z" fill="var(--main)"/>`; if (b === null) o += `<path d="M${W - 2} ${y}l-12 -8v16z" fill="var(--main)"/>`; });
+  // dots last, and an open dot stays open where two pieces meet
+  g.nl.forEach(([a, b, ca, cb]) => [[a, ca], [b, cb]].forEach(([v, c]) => { if (v !== null) o += `<circle cx="${X(v)}" cy="${y}" r="6" fill="${c ? 'var(--main)' : 'var(--card)'}" stroke="var(--main)" stroke-width="2.5"/>`; }));
+  return o + '</svg>';
+}
+function angle(g){
+  const S = 220, c = S / 2, t = g.ang * Math.PI / 180, L = 88, ex = c + L * Math.cos(t), ey = c - L * Math.sin(t), s = Math.sign(t), n = Math.abs(t), k0 = 20, gr = Math.min(1.9, 50 / n);
+  const T = (a, b, x, an, f) => `<text x="${a}" y="${b}" text-anchor="${an}"${f ? ` style="fill:${f}"` : ''}>${x}</text>`;
+  let d = '', rad = u => k0 + gr * u, N = Math.max(24, Math.ceil(n * 14)), end = n - 9 / rad(n);
+  if (!g.ref || g.ang >= 90) for (let i = 0; i <= N; i++) { const u = end * i / N, r = rad(u); d += (i ? 'L' : 'M') + (c + r * Math.cos(s * u)).toFixed(1) + ' ' + (c - r * Math.sin(s * u)).toFixed(1); }
+  const rr = rad(n), hx = c + rr * Math.cos(t), hy = c - rr * Math.sin(t), tx = -Math.sin(t) * s, ty = -Math.cos(t) * s, bx = hx - 9 * tx, by = hy - 9 * ty;
+  let o = `<svg viewBox="0 0 ${S} ${S}" role="img" aria-label="Angle of ${g.ang} degrees in standard position"><path d="M6 ${c}H${S - 6}M${c} 6V${S - 6}" stroke="var(--mute)" stroke-width="1.5"/>` + T(S - 6, c - 6, 'x', 'end') + T(c + 7, 16, 'y', 'start') +
+    `<path d="M${c} ${c}L${ex} ${ey}" stroke="var(--main)" stroke-width="3" stroke-linecap="round"/><circle cx="${ex}" cy="${ey}" r="3.5" fill="var(--main)"/>` + (d ? `<path d="${d}" fill="none" stroke="var(--acc)" stroke-width="2"/><path d="M${hx} ${hy}L${bx - ty * 5} ${by + tx * 5}L${bx + ty * 5} ${by - tx * 5}Z" fill="var(--acc)"/>` : '');
+  if (g.ref) { const p = ((g.ang % 360) + 360) % 360, q = Math.floor(p / 90), r = [p, 180 - p, p - 180, 360 - p][q], base = q === 0 || q === 3 ? 0 : 180, m = (p + (q === 3 ? 360 : base)) / 2 * Math.PI / 180, R = 44, A = v => [c + R * Math.cos(v * Math.PI / 180), c - R * Math.sin(v * Math.PI / 180)], [a0, a1] = [A(base), A(p)], sw = q === 0 || q === 2 ? 0 : 1;
+    o += `<path d="M${a0}A${R} ${R} 0 0 ${sw} ${a1}" fill="none" stroke="var(--main)" stroke-width="2" stroke-dasharray="4 3"/>` + T(c + 63 * Math.cos(m), c - 63 * Math.sin(m) + 4, r + '°', 'middle', 'var(--main)'); }
+  return o + '</svg>';
+}
+function figure(g){
+  const P = g.tg, K = Object.keys(P); let xs = K.map(k => P[k][0]), ys = K.map(k => P[k][1]);
+  if (g.O) { xs.push(g.O[0] - g.O[2], g.O[0] + g.O[2]); ys.push(g.O[1] - g.O[2], g.O[1] + g.O[2]); }
+  (g.Ci || []).forEach(c => { xs.push(c[0] - c[2], c[0] + c[2]); ys.push(c[1] - c[2], c[1] + c[2]); });
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), k = Math.min(250 / (x1 - x0), 180 / (y1 - y0 || 1)), m = 40, W = (x1 - x0) * k + 2 * m, H = (y1 - y0) * k + 2 * m;
+  const X = p => m + (p[0] - x0) * k, Y = p => H - m - (p[1] - y0) * k, Q = {}; K.forEach(n => Q[n] = [X(P[n]), Y(P[n])]);
+  const mx = K.reduce((a, n) => a + Q[n][0], 0) / K.length, my = K.reduce((a, n) => a + Q[n][1], 0) / K.length, U_ = (a, b) => { const d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [(b[0] - a[0]) / d, (b[1] - a[1]) / d]; };
+  const T = (x, y, s, f) => `<text x="${x.toFixed(1)}" y="${(y + 4).toFixed(1)}" text-anchor="middle"${f ? ` style="${f}"` : ''}>${esc(s)}</text>`;
+  let o = `<svg viewBox="0 0 ${W.toFixed(0)} ${(H + (g.cap ? 14 : 0)).toFixed(0)}" role="img" aria-label="Diagram: ${esc((g.E || []).filter(e => e[2]).map(e => e[0] + e[1] + ' = ' + e[2]).join(', '))}">`, lab = '';
+  // Ci: circles [x, y, r, shaded]. F: shaded polygon
+  if (g.F) o += `<path d="M${g.F.map(n => Q[n].join(' ')).join('L')}Z" fill="var(--acc)" opacity=".24"/>`;
+  (g.Ci || []).forEach(([x, y, r, s]) => o += `<circle cx="${X([x])}" cy="${Y([0, y])}" r="${r * k}" fill="var(--card)" stroke="var(--main)" stroke-width="2"/>` + (s ? `<circle cx="${X([x])}" cy="${Y([0, y])}" r="${r * k}" fill="var(--acc)" opacity=".24"/>` : ''));
+  if (g.O) o += `<circle cx="${X(g.O)}" cy="${Y(g.O)}" r="${g.O[2] * k}" fill="none" stroke="var(--mute)" stroke-width="1.5"/>`;
+  (g.E || []).forEach(([a, b, l, d]) => { const p = Q[a], q = Q[b], u = U_(p, q); let nx = -u[1], ny = u[0]; const cx = (p[0] + q[0]) / 2, cy = (p[1] + q[1]) / 2; if ((mx - cx) * nx + (my - cy) * ny > 0) { nx = -nx; ny = -ny; } if (d && Math.abs(nx) > .9) nx = 1;
+    o += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="var(--main)" stroke-width="2.2" stroke-linecap="round"${d ? ' stroke-dasharray="5 4"' : ''}/>`; const off = 13 + Math.abs(nx) * l.length * 2.7; if (l) lab += T(cx + nx * off, cy + ny * off, l, 'font-weight:700'); });
+  (g.Rt || []).forEach(([v, a, b]) => { const p = Q[v], u = U_(p, Q[a]), w = U_(p, Q[b]), z = 10; o += `<path d="M${p[0] + u[0] * z} ${p[1] + u[1] * z}L${p[0] + (u[0] + w[0]) * z} ${p[1] + (u[1] + w[1]) * z}L${p[0] + w[0] * z} ${p[1] + w[1] * z}" fill="none" stroke="var(--mute)" stroke-width="1.5"/>`; });
+  const wedge = (p, t0, t1, s) => { let d = t1 - t0; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; const h = Math.abs(d), R = h < .7 ? 30 : 20, r2 = h < .4 ? R + 42 : h < .5 ? R + 24 : h < .9 ? R + 20 : R + 16, mid = t0 + d / 2, A = t => [p[0] + R * Math.cos(t), p[1] + R * Math.sin(t)];
+    o += `<path d="M${A(t0)}A${R} ${R} 0 0 ${d > 0 ? 1 : 0} ${A(t0 + d)}" fill="none" stroke="var(--acc)" stroke-width="2"/>`; lab += T(p[0] + r2 * Math.cos(mid), p[1] + r2 * Math.sin(mid), s, 'fill:var(--acc);font-weight:700'); };
+  (g.N || []).forEach(([v, a, b, s]) => wedge(Q[v], Math.atan2(Q[a][1] - Q[v][1], Q[a][0] - Q[v][0]), Math.atan2(Q[b][1] - Q[v][1], Q[b][0] - Q[v][0]), s));
+  // north lines: [vertex, length up (+) or down (-), angle label, other end]
+  (g.Nl || []).forEach(([v, len, s, to]) => { const p = Q[v], L = Math.sign(len) * 88; o += `<path d="M${p[0]} ${p[1]}V${p[1] - L}" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 3"/>` + (L > 0 ? T(p[0] - 10, p[1] - L + 14, 'N') : ''); wedge(p, L > 0 ? -Math.PI / 2 : Math.PI / 2, Math.atan2(Q[to][1] - p[1], Q[to][0] - p[0]), s); });
+  if (!g.nv) K.forEach(n => { const u = U_([mx, my], Q[n]); lab += T(Q[n][0] + u[0] * 14, Q[n][1] + u[1] * 14, n, 'font-weight:800'); });
+  if (g.cap) lab += T(W / 2, H - 2, g.cap, 'font-weight:700');
+  return o + lab + '</svg>';
+}
+function region(g){
+  const W = 340, [x0, x1, y0, y1] = g.w, H = Math.round(W * Math.min(1.25, Math.max(.8, (y1 - y0) / (x1 - x0)))), X = x => (x - x0) * W / (x1 - x0), Y = y => (y1 - y) * H / (y1 - y0), [tx, ty] = g.t || [1, 1], id = 'r' + (region.n = (region.n || 0) + 1);
+  let o = `<svg viewBox="-1 -1 ${W + 2} ${H + 2}" role="img" aria-label="Graph"><defs><clipPath id="${id}"><rect width="${W}" height="${H}"/></clipPath>`, line = '', sh = [];
+  const it = (a, b, t) => { const r = []; for (let i = Math.ceil(a / t - 1e-9); i * t <= b + 1e-9; i++) r.push(+(i * t).toFixed(6)); return r; };
+  g.c.forEach((c, i) => {
+    let d, area; const all = `M0 0H${W}V${H}H0Z`;
+    if (c.v !== undefined) { const x = X(c.v); d = `M${x} 0V${H}`; area = c.s > 0 ? `M${x} 0H${W}V${H}H${x}Z` : `M0 0H${x}V${H}H0Z`; }
+    else if (c.o !== undefined) { const rx = c.o * W / (x1 - x0), ry = c.o * H / (y1 - y0), a = X(0), b = Y(0); d = `M${a - rx} ${b}a${rx} ${ry} 0 1 0 ${2 * rx} 0a${rx} ${ry} 0 1 0 ${-2 * rx} 0Z`; area = c.s > 0 ? all + d : d; }
+    else { const f = new Function('x', 'return ' + c.f), pts = []; for (let k = 0; k <= 240; k++) { const x = x0 + (x1 - x0) * k / 240; pts.push(X(x).toFixed(1) + ' ' + Math.max(-900, Math.min(H + 900, Y(f(x)))).toFixed(1)); } d = 'M' + pts.join('L'); area = d + (c.s > 0 ? `V-950H0Z` : `V${H + 950}H0Z`); }
+    if (c.s) { o += `<clipPath id="${id}c${i}"><path d="${area}" clip-rule="evenodd"/></clipPath>`; sh.push(i); }
+    line += `<path d="${d}" fill="none" stroke="var(--main)" stroke-width="2.5"${c.d ? ' stroke-dasharray="8 5"' : ''}/>`;
+  });
+  o += '</defs>';
+  if (sh.length) o += `<g clip-path="url(#${id})">` + sh.map(i => `<g clip-path="url(#${id}c${i})">`).join('') + `<rect width="${W}" height="${H}" fill="var(--acc)" opacity=".24"/>` + '</g>'.repeat(sh.length + 1);
+  it(x0, x1, tx).forEach(v => o += `<line x1="${X(v)}" y1="0" x2="${X(v)}" y2="${H}" stroke="var(--mute)" opacity=".22"/>`);
+  it(y0, y1, ty).forEach(v => o += `<line x1="0" y1="${Y(v)}" x2="${W}" y2="${Y(v)}" stroke="var(--mute)" opacity=".22"/>`);
+  o += `<path d="M0 ${Y(0)}H${W}M${X(0)} 0V${H}" stroke="var(--ink)" stroke-width="1.6"/><g clip-path="url(#${id})">${line}</g>`;
+  const nx = (x1 - x0) / tx > 13 ? (tx * 2) : tx, ny = (y1 - y0) / ty > 13 ? ty * 2 : ty, big = tx >= 100 && tx < 1000, bx = big ? 300 : nx, by = big ? 300 : ny;
+  it(x0, x1, bx).forEach(v => { if (v && X(v) > 8 && X(v) < W - 14) o += `<text class="tk" x="${X(v)}" y="${Math.min(H - 3, Y(0) + 12)}" text-anchor="middle">${MN(v)}</text>`; });
+  it(y0, y1, by).forEach(v => { if (v && Y(v) > 14 && Y(v) < H - 4) o += `<text class="tk" x="${X(0) - 4}" y="${Y(v) + 3}" text-anchor="end">${MN(v)}</text>`; });
+  o += `<text x="${W - 4}" y="${Y(0) - 6}" text-anchor="end" font-style="italic">x</text><text x="${X(0) + 6}" y="12" font-style="italic">y</text>`;
+  (g.P || []).forEach(([a, b, l, p]) => { const w = p.includes('w'), s = p.includes('s'), t = l || `(${MN(a)}, ${MN(b)})`; o += `<circle cx="${X(a)}" cy="${Y(b)}" r="4.5" fill="var(--ink)"/><text x="${X(a) + (w ? -8 : 8)}" y="${Y(b) + (s ? 17 : -8)}" text-anchor="${w ? 'end' : 'start'}" style="font-weight:700;font-size:13px">${esc(t)}</text>`; });
+  return o + '</svg>';
+}
+const kind = g => g.tri ? 't' : g.nl ? 'nl' : g.ang !== undefined ? 'ang' : g.tg ? 'tg' : 'g';
+const plot = g => ({t: tri, nl: numline, ang: angle, tg: figure, g: region})[kind(g)](g);
+const U = window.UNITS || [];
+const plain = l => l === 'Solution' ? '' : l.replace(/[^a-z0-9]/gi, '').toLowerCase();
+// links: #l93-ex4-7 (lesson 9.3, EX4, number 7); #l91b-ex1-3 (second section of 9.1); #l9R-q10-2 (review)
+const secs = L => [...new Set(L.qs.map(Q => Q.part))];
+const slug = (L, Q, P) => { const s = secs(L); return 'l' + L.id.replace('.', '') + (s.length > 1 ? 'ab'[s.indexOf(Q.part)] : '') + '-' + (L.review ? 'q' : '') + Q.n.toLowerCase() + '-' + P.l; };
+const label = (Q, P) => Q.n + ' number ' + P.l;
+const all = [];
+U.forEach(u => u.lessons.forEach(L => L.qs.forEach(Q => Q.items.forEach(P => all.push({u, L, Q, P, id: slug(L, Q, P)})))));
+const find = id => all.findIndex(x => x.id === id);
+let unit = '', lesson = '', cur = -1, work = false;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const go = el => el.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
+
+// add each new unit here, and add its dataN.js to the script list above
+const planned = [['6','Systems of Equations and Inequalities'],['2','Radical Expressions and Equations'],['3','Rational Expressions and Equations'],['7','Trigonometry'],['9','Financial Literacy']];
+$('su').innerHTML += planned.map(([n, t]) => { const has = U.some(u => u.id === n); return `<option value="${n}"${has ? '' : ' disabled'}>Unit ${n}: ${t}${has ? '' : ' (coming soon)'}</option>`; }).join('');
+
+function setHash(h){ if (location.hash.slice(1) !== h) history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); try { localStorage.setItem('pc11-last', h); } catch(e) {} }
+function save(){ window.claude?.hot?.snapshot?.(() => ({unit, lesson, id: cur >= 0 ? all[cur].id : '', work})); }
+
+function pickUnit(id, lid){
+  const u = U.find(x => x.id === id);
+  unit = u ? id : '';
+  $('su').value = unit;
+  $('empty').hidden = !!u; $('grid').hidden = !u; $('sl').disabled = !u;
+  if (!u) { $('view').hidden = true; cur = -1; lesson = ''; $('sl').innerHTML = '<option value="">Choose a unit first</option>'; $('title').textContent = 'Choose a unit'; setHash(''); save(); return; }
+  $('title').textContent = `Unit ${u.id}: ${u.title}`;
+  $('sl').innerHTML = u.lessons.map(L => `<option value="${L.id}">${L.review ? `Unit ${u.id} Review` : `${L.id} ${esc(L.t)}`}</option>`).join('');
+  pickLesson(lid && u.lessons.some(L => L.id === lid) ? lid : u.lessons[0].id);
+}
+function pickLesson(lid){
+  const u = U.find(x => x.id === unit), L = u.lessons.find(x => x.id === lid);
+  lesson = lid; $('sl').value = lid;
+  const sec = secs(L), two = sec.length > 1;
+  const row = Q => `<div class="ex"><h4><b>${L.review ? 'Question ' + Q.n : Q.n}</b>${esc(Q.d)}</h4><div class="qrow">` + Q.items.map(P => `<button class="chip" data-id="${slug(L, Q, P)}" aria-label="${L.review ? 'Review question' : 'Lesson ' + L.id} ${label(Q, P)}">${P.l}</button>`).join('') + '</div></div>';
+  const col = (h, qs) => `<div class="col">${h}${qs.map(row).join('')}</div>`;
+  let cols;
+  if (two) cols = sec.map(k => { const [t, pg] = k.split(': '); return col(`<h3><b>${esc(t)}</b> · ${esc(pg)}</h3>`, L.qs.filter(Q => Q.part === k)); });
+  else { // one workbook section: split its exercises over two columns of about the same height
+    const h = Q => 1 + Math.ceil(Q.items.length / 9), tot = L.qs.reduce((a, Q) => a + h(Q), 0); let a = 0, n = L.qs.findIndex(Q => (a += h(Q)) >= tot / 2) + 1;
+    cols = [L.qs.slice(0, n), L.qs.slice(n)].filter(x => x.length).map(x => col('', x)); }
+  const [t0, p0] = sec[0].split(': ');
+  $('grid').innerHTML = `<section class="les"><h2><span>${L.review ? 'Unit ' + u.id : L.id}</span> ${esc(L.review ? 'Review' : L.t)}</h2>${two ? '' : `<div class="col"><h3><b>${esc(t0)}</b> · ${esc(p0)}</h3></div>`}<div class="cols" style="grid-template-columns:repeat(${cols.length},minmax(0,1fr))">${cols.join('')}</div></section>`;
+  if (cur >= 0 && all[cur].L.id === lid) document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-current', c.dataset.id === all[cur].id ? 'true' : 'false'));
+  else { cur = -1; $('view').hidden = true; setHash('l' + lid.replace('.', '')); }
+  save();
+}
+
+function show(i, opts = {}){
+  if (i < 0 || i >= all.length) return;
+  cur = i; work = !!opts.work;
+  const {u, L, Q, P, id} = all[cur];
+  if (unit !== u.id) pickUnit(u.id, L.id); else if (lesson !== L.id) pickLesson(L.id);
+  document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-current', c.dataset.id === id ? 'true' : 'false'));
+  $('view').hidden = false;
+  const tags = [L.review ? `<span class="tag">Unit ${esc(u.id)} Review</span>` : `<span class="tag">Practice ${esc(L.id)}</span>`];
+  $('meta').innerHTML = tags.join('');
+  $('stem').innerHTML = `<b>${Q.n}${L.review ? '.' : ''}</b> ` + html(Q.p) + (Q.fig ? `<img class="fig" src="${Q.fig}" alt="Diagram for question ${Q.n}">` : '');
+  $('q').hidden = !P.q && !P.d2; $('q').innerHTML = `<b class="n"${P.q ? '' : ' hidden'}>${esc(P.l)}</b><span>${P.q ? line(P.q) : ''}</span>` + (P.d2 ? `<div class="figw"><div class="sg dia ${kind(P.d2)}">${plot(P.d2)}</div></div>` : '') + (P.fig ? `<div class="figw"><img class="fig" src="${P.fig}" alt="Diagram for part ${esc(P.l)}"></div>` : '');
+  $('box').className = P.k ? 'ans hint' : 'ans'; $('lab').textContent = P.k ? 'Hint' : 'Answer';
+  $('ans').innerHTML = P.k ? tex(P.k) : line(P.a);
+  $('steps').innerHTML = P.s.map(([m, w, g], k) => `<li><div class="sd"><b>Step ${k + 1}:</b> ${tex(w)}</div><div class="sm">${line(m)}</div>${g ? `<div class="sg ${kind(g)}">${plot(g)}</div>` : ''}</li>`).join('');
+  $('helps').innerHTML = Q.help.map(k => `<button aria-expanded="false" data-h="${k}">${tex(u.help[k].t)}</button>`).join('');
+  $('ref').className = 'ref'; $('ref').innerHTML = '';
+  const more = Q.more[P.m];
+  $('more').innerHTML = `<p class="mq">${tex(more.q, true)}</p><button id="bans">Show answer</button><p class="ma" id="ma">${tex(more.a, true).replace(/ \(2\) /, '<br>(2) ')}</p>`;
+  $('bans').onclick = () => { $('ma').classList.toggle('open'); $('bans').textContent = $('ma').classList.contains('open') ? 'Hide answer' : 'Show answer'; };
+  $('prev').disabled = cur === 0 || all[cur - 1].u.id !== u.id;
+  $('next').disabled = cur === all.length - 1 || all[cur + 1].u.id !== u.id;
+  paintWork();
+  setHash(id);
+  if (opts.scroll) go($('view'));
+}
+function paintWork(){
+  $('steps').hidden = !work;
+  $('bwork').textContent = work ? 'Hide work' : 'Show work';
+  $('bwork').setAttribute('aria-expanded', String(work));
+  save();
+}
+$('bwork').onclick = () => { work = !work; paintWork(); };
+$('su').onchange = () => pickUnit($('su').value);
+$('sl').onchange = () => pickLesson($('sl').value);
+$('grid').onclick = e => { const c = e.target.closest('.chip'); if (c) show(find(c.dataset.id), {scroll: true}); };
+$('prev').onclick = () => show(cur - 1);
+$('next').onclick = () => show(cur + 1);
+$('up').onclick = () => { const c = document.querySelector('.chip[aria-current=true]'); go(document.querySelector('header .band')); c?.focus({preventScroll: true}); };
+$('helps').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const open = b.getAttribute('aria-expanded') === 'true';
+  document.querySelectorAll('#helps button').forEach(x => x.setAttribute('aria-expanded', 'false'));
+  if (open) { $('ref').className = 'ref'; return; }
+  const h = all[cur].u.help[b.dataset.h];
+  b.setAttribute('aria-expanded', 'true');
+  $('ref').innerHTML = `<h3>${tex(h.t)}</h3><p>${html(h.b)}</p>`; $('ref').className = 'ref open';
+};
+function route(h, d){
+  if (!h) return false;
+  const i = find(h);
+  if (i >= 0) { show(i, {work: d && d.id === h ? d.work : false}); return true; }
+  const m = /^u(\d+)$/.exec(h);
+  if (m && U.some(u => u.id === m[1])) { pickUnit(m[1]); return true; }
+  const n = /^l(\d)(\d+|R)$/.exec(h);
+  if (n) { const lid = n[1] + '.' + n[2], u = U.find(x => x.lessons.some(L => L.id === lid)); if (u) { pickUnit(u.id, lid); return true; } }
+  return false;
+}
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (!(cur >= 0 && all[cur].id === h)) route(h); });
+addEventListener('claude:export', e => e.detail.setRows('#grid', all.map(x => ({Lesson: x.L.id, Question: label(x.Q, x.P), Answer: x.P.a || x.P.k || x.P.s[x.P.s.length - 1][0], Steps: x.P.s.map(s => s[1] + ' → ' + s[0]).join(' | ')}))));
+function start(d){
+  d = d || {};
+  let last = ''; try { last = localStorage.getItem('pc11-last') || ''; } catch(e) {}
+  const ok = route(d.id, d) || (d.lesson && route('l' + d.lesson.replace('.', ''))) || (d.unit && route('u' + d.unit)) || route(location.hash.slice(1)) || route(last);
+  if (ok && cur >= 0) requestAnimationFrame(() => $('view').scrollIntoView({block: 'start'}));
+}
+const hot = window.claude?.hot;
+hot?.ready ? hot.ready(start) : start(hot?.data ?? {});
+}
+</script>
+</body>
+</html>
